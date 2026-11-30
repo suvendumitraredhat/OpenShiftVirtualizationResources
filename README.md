@@ -106,6 +106,7 @@ OpenShift Migration Advisor is available on [console.redhat.com](https://console
 [Support Policies for RHEL High Availability Clusters - Red Hat OpenShift Virtualization Virtual Machines as Cluster Members](https://access.redhat.com/articles/6957995) <br>
 
 ## Blogs
+[Nov 2026 Draining 10K VMs with Dirty Memory at 100-Node Scale](https://developers.redhat.com/blog/2026/11/23/draining-10k-vms-dirty-memory-100-node-scale)  <br>
 [Nov 2026 High Scale Performance Testing of OpenShift Virtualization : An Introduction](https://developers.redhat.com/blog/2026/11/20/high-scale-performance-testing-openshift-virtualization-introduction?source) <br>
 [Performance-How to run I/O workloads on OpenShift Virtualization VMs](https://developers.redhat.com/articles/2026/11/03/how-run-io-workloads-openshift-virtualization-vms#) <br>
 [Scaling localnet user-defined networks (CUDNs) in Red Hat OpenShift to 3,500 networks](https://developers.redhat.com/articles/2026/09/21/scaling-localnet-cudn-user-defined-networks-in-red-hat-openshift-to-3500-networks#) <br>
